@@ -2,7 +2,10 @@
 
 A file management tool built with Python's **`pathlib`** that lets you **create, read, update and delete** text files. It comes in two versions: a simple terminal (CLI) program and a styled **Streamlit** web app with a dark glass-style interface.
 
-![Home screen](screenshots/home.png)
+**🔗 Live Demo:** https://file-handling-python-ghfl5s9xymaruvtzhxi9us.streamlit.app/
+
+![Home screen]![Uploading Home.png…]()
+
 
 ---
 
@@ -14,7 +17,6 @@ A file management tool built with Python's **`pathlib`** that lets you **create,
 - **Delete:** remove a file safely, with a clear message if it does not exist
 - **File browser:** list the files in the workspace with their size and last modified time
 - **Quick pick:** select an existing file from a dropdown instead of typing its name
-- **Workspace switching:** change the working directory from the app
 - **Safe paths:** file paths must stay inside the workspace, so names like `../something` are rejected
 - **Error handling:** every operation returns a clear success or error message
 - **Two versions:** `main.py` for the terminal and `app.py` for the web UI
@@ -88,7 +90,7 @@ press 3 for updating a file
 press 4 for deleting a file
 ```
 
-> This app manages files on your own computer, so it is meant to be run locally and has no live demo.
+> Demo note: on the live demo, files are stored on the server, shared between visitors and reset when the app restarts.
 
 ## How It Works
 
